@@ -1,0 +1,14 @@
+{
+  "name": "nano-git-pulse",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Multi-Repo Git Auditor, Commit Velocity Tracker & Web Dashboard",
+  "main": "src/auditor.js",
+  "bin": {
+    "nano-git": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
